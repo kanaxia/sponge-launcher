@@ -2,70 +2,30 @@
 
 <img src="art/sponge.svg" width="64" height="64" alt="">
 
-I grew up playing *SpongeBob SquarePants: SuperSponge* on the Game Boy Advance. I made Sponge Launcher so I could come back to those levels on a bigger screen, pick up a controller, and carry on where I left off. The first time you play, the launcher reads the artwork, music, and other game data from your own cartridge dump. After that, you can put the ROM away and play offline.
+I grew up playing *SpongeBob SquarePants: SuperSponge* on the Game Boy Advance. I made Sponge Launcher so I could revisit Bikini Bottom on a bigger screen, pick up a controller, and come back the next day with my progress saved. It’s a desktop recreation of the game. On your first launch, it reads the artwork, music, and level data from your own cartridge dump. After that, you can put the ROM away.
 
-| Download | What to expect |
-| --- | --- |
-| [Windows 1.2.1](https://github.com/kanaxia/sponge-launcher/releases/download/v1.2.1/Sponge-Launcher-Windows.zip) | A portable app for 64-bit Windows 10 and 11. It starts fullscreen on a fresh install and shows more of the level on a wide display. |
-| [Linux 1.1.2](https://github.com/kanaxia/sponge-launcher/releases/download/v1.1.2/Sponge-Launcher-Linux.zip) | A Flatpak for x86-64 Linux, including Steam Deck in Desktop Mode. This earlier build plays in the original 3:2 frame, in a window or fullscreen. |
+## Windows
 
-## Getting started
+**[Download Windows 1.3.0](https://github.com/kanaxia/sponge-launcher/releases/download/v1.3.0/Sponge-Launcher-Windows.zip)** · 64-bit Windows 10 and 11
 
-You’ll need your own unmodified USA/Europe `.gba` file. If it’s inside a ZIP or 7z archive, extract it first.
+Extract the ZIP, put your compatible `.gba` file beside **Sponge Launcher.exe**, and open the launcher. It starts fullscreen. On a wide display you can see farther into each level, and where the map ends, the scenery carries into the margins. If you remember the game a particular way, turn on **Letterbox** for the original framing, or leave **Difficulty** and **HUD Transition** on **Original** for the familiar damage and timing.
 
-**Windows.** Right-click the download, choose **Extract All**, and put the `.gba` next to `Sponge Launcher.exe`. Open the launcher. It creates `game-assets.dat` in the same folder and uses that file whenever you play again. Keep it beside the executable. If Windows reports a missing runtime, install the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/). The launcher is unsigned.
+Prefer a tougher run? **Gameplay Options** goes all the way from double damage to a single lethal hit. You can also speed up the status panels, see the bindings for your controller, and return to the main menu from a paused level. [Windows guide and controls](docs/windows.md)
 
-**Linux.** Extract the ZIP and install `Sponge-Launcher.flatpak`. If your software manager handles local Flatpak bundles, you can open the file there. From a terminal in the extracted folder, the install command is
+## Linux
 
-```sh
-flatpak install --user ./Sponge-Launcher.flatpak
-```
+**[Download Linux 1.1.2](https://github.com/kanaxia/sponge-launcher/releases/download/v1.1.2/Sponge-Launcher-Linux.zip)** · x86-64 Flatpak, including Steam Deck
 
-Stay online for installation so Flatpak can fetch the shared runtime if needed. Open **Sponge Launcher** from your app menu and choose your `.gba`. On Steam Deck, do this in Desktop Mode. To play from Gaming Mode afterward, add Sponge Launcher to Steam as a non-Steam game. [Flatpak setup by distribution](https://flatpak.org/setup/)
+This edition keeps the handheld’s 3:2 picture in a window or fullscreen, with integer scaling, keyboard and controller support, and saves between levels. It’s the earlier release. Expanded scenery, difficulty settings, and adjustable HUD speed are available in the Windows edition.
 
-## Playing on a bigger screen
+Extract the ZIP and install the Flatpak, then open **Sponge Launcher** from your app menu and choose your ROM. On Steam Deck, start in Desktop Mode. [Linux and Steam Deck guide](docs/linux.md)
 
-On Windows, a wider screen lets you see farther into a level while SpongeBob and the platforms keep their proportions. The status panels follow the edges of the view. Title, story, and level-card backgrounds extend around the original artwork, with the action and dialogue still framed in the middle.
+## About the project
 
-If you prefer the handheld framing, turn **Letterbox** on in **Display Options**. That restores the original 240 × 160 composition, including the HUD. **Integer Scale** is a separate choice on both platforms. It enlarges each game pixel by a whole number for crisp edges. Press **F11** or **Alt+Enter** to switch between a window and fullscreen.
+Sponge Launcher is an unofficial project by Kanaxia. It is unaffiliated with and has no endorsement or sponsorship from Nickelodeon, Paramount, THQ, or the original developers. Stephen Hillenburg created *SpongeBob SquarePants*. Climax Development Ltd. developed the original game, published by THQ Inc. in 2001.
 
-Windows 1.2.1 also puts **Display Options** in the pause menu. **Quit Level** takes you back to the main menu. On Linux 1.1.2, display settings are in the main menu and **Quit Level** returns to level select.
+Bring your own legally obtained, unmodified USA/Europe cartridge dump. The downloads contain the launcher and its documentation. The original game’s graphics, audio, and other game data come from your copy and stay on your computer. Please share the release link and keep your ROM, imported data, and saves private.
 
-## Controls and progress
+The launcher icon is adapted from Google’s Noto Emoji artwork. Generative AI assisted with development, review, and testing. Each download includes the applicable third-party notices. [Icon attribution and license](art/LICENSE.txt)
 
-| Action | Keyboard | Controller (Type A) |
-| --- | --- | --- |
-| Move | Arrow keys or WASD | D-pad or left stick |
-| Jump | Space | Bottom face button |
-| Fire | J | Left face button |
-| Use tool | K | Top face button or right trigger |
-| Show status | Q | Left shoulder |
-| Pause | Esc or Enter | Start |
-
-Menus keep the original game’s **A** and **B** prompts. With the default layout, **A** means confirm (Space, Enter, or the bottom face button) and **B** means back (Esc or the right face button). **Options Menu → Controller Options** shows the bindings for your keyboard or connected pad. Choose **Type B** if you prefer to swap jump and fire.
-
-Clearing a level saves your progress. **Continue** starts at the beginning of your saved level, and you can revisit earlier stages. If you quit halfway through a level, you’ll replay that level from the start.
-
-<details>
-<summary>Updating or moving your save</summary>
-
-On Windows, close the game and extract the new version into a fresh folder. Copy your old `save` folder and `game-assets.dat` beside the new executable. You can also import the ROM again. A copied save carries over your display preferences, including a previous choice to play in a window. If the launcher’s folder is read-only, look for the save in `%APPDATA%\Sponge Launcher`.
-
-On Linux, installing an update keeps your progress and imported data. To back them up, copy `~/.var/app/io.github.kanaxia.SpongeLauncher/data/Sponge Launcher/` while the game is closed.
-
-</details>
-
-<details>
-<summary>Checking a ROM that won’t import</summary>
-
-The supported file is 4,194,304 bytes. Its SHA-256 fingerprint is `e4e37b9b4213ffd3f309dcf418d0dbe191f2aac4674d90de7b2214df802b8cf0`. You can rename the file as long as you keep the `.gba` extension. Patched copies have a different fingerprint.
-
-</details>
-
-## Credits
-
-Sponge Launcher is an independent project by Kanaxia. Climax developed the original GBA game, published by THQ in 2001. The game and its characters belong to their respective owners. Please keep your ROM and imported game data private.
-
-The sponge icon comes from Google’s Noto Emoji project. Generative AI assisted with development, review, and testing. Each download includes credits and third-party license notices. [Icon license](art/LICENSE.txt)
-
-If something goes wrong, tell us which version you ran, your operating system, and what happened. A screenshot of an error message is welcome. Please leave ROMs and imported game data out of reports. [Report an issue](https://github.com/kanaxia/sponge-launcher/issues/new) · [Release history](https://github.com/kanaxia/sponge-launcher/releases)
+If something goes wrong, tell me which release you downloaded, what system you’re using, and what you saw. The exact wording of an error is especially helpful. [Report an issue](https://github.com/kanaxia/sponge-launcher/issues/new) · [Release history](https://github.com/kanaxia/sponge-launcher/releases)
