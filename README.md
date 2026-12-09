@@ -4,7 +4,7 @@
 
 I grew up playing *SpongeBob SquarePants: SuperSponge* on the Game Boy Advance. Sponge Launcher is a desktop recreation of it, plus some extras. On your first launch, the executable reads the artwork, music, and level data from your own cartridge dump.
 
-Most aspect ratios are supported. If you remember the game a particular way, turn on **Letterbox** for the original framing, or leave **Difficulty** and **HUD Transition** on **Original** for the familiar damage and timing.
+Most aspect ratios are supported. If you remember the game a particular way, turn on **Letterbox** for the original framing, or leave **Difficulty** and **HUD Transition** on **Original** for an unmodified feel.
 
 Prefer a tougher run? **Gameplay Options** goes all the way from double damage to a single lethal hit. You can also speed up the status panels, see the bindings for your controller, and return to the main menu from a paused level.
 
