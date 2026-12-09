@@ -2,8 +2,6 @@
 
 <img src="art/sponge.svg" width="64" height="64" alt="">
 
-My work is done. I have achieved perfection.
-
 I grew up playing *SpongeBob SquarePants: SuperSponge* on the Game Boy Advance. I made Sponge Launcher so I could revisit Bikini Bottom on a bigger screen, pick up a controller, and come back the next day with my progress saved. It’s a desktop recreation of the game. On your first launch, it reads the artwork, music, and level data from your own cartridge dump. After that, you can put the ROM away.
 
 ## Windows
@@ -20,7 +18,7 @@ Prefer a tougher run? **Gameplay Options** goes all the way from double damage t
 
 Extract the ZIP, open **Sponge-Launcher.flatpak** in your software manager, and install it. The first time you open Sponge Launcher from your app menu, choose your cartridge dump. If you’re updating from 1.1.2, your imported game, progress, and settings carry over.
 
-The Flatpak now has the expanded view, difficulty choices, faster status panels, and pause-menu display controls. A fresh install opens fullscreen. On Steam Deck, install in Desktop Mode, then add Sponge Launcher to Steam if you’d like to play in Gaming Mode. [Linux and Steam Deck guide](docs/linux.md)
+The Flatpak has the expanded view, difficulty choices, faster HUD option, and pause-menu display controls. A fresh install opens fullscreen. On Steam Deck, install in Desktop Mode, then add Sponge Launcher to Steam if you’d like to play in Gaming Mode. [Linux and Steam Deck guide](docs/linux.md)
 
 ## About the project
 
