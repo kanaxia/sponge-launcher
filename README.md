@@ -16,9 +16,7 @@ Prefer a tougher run? **Gameplay Options** goes all the way from double damage t
 
 **[Download Linux 1.3.0](https://github.com/kanaxia/sponge-launcher/releases/download/v1.3.0/Sponge-Launcher-Linux.zip)** · x86-64 Flatpak
 
-Extract the ZIP, open **Sponge-Launcher.flatpak** in your software manager, and install it. The first time you open Sponge Launcher from your app menu, choose your cartridge dump. If you’re updating from 1.1.2, your imported game, progress, and settings carry over.
-
-The Flatpak has the expanded view, difficulty choices, faster HUD option, and pause-menu display controls. A fresh install opens fullscreen. On Steam Deck, install in Desktop Mode, then add Sponge Launcher to Steam if you’d like to play in Gaming Mode. [Linux and Steam Deck guide](docs/linux.md)
+Extract the ZIP, open **Sponge-Launcher.flatpak** in your software manager, and install it. The first time you open Sponge Launcher from your app menu, choose your cartridge dump. [Linux and Steam Deck guide](docs/linux.md)
 
 ## About the project
 
