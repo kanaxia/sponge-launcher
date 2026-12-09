@@ -2,9 +2,7 @@
 
 <img src="art/sponge.svg" width="64" height="64" alt="">
 
-I grew up playing *SpongeBob SquarePants: SuperSponge* on the Game Boy Advance. I made Sponge Launcher so I could revisit Bikini Bottom on a bigger screen, pick up a controller, and come back the next day with my progress saved.
-
-Sponge Launcher is a desktop recreation of the game, plus some cool extras. On your first launch, it reads the artwork, music, and level data from your own cartridge dump. After that, your ROM file is no longer needed.
+I grew up playing *SpongeBob SquarePants: SuperSponge* on the Game Boy Advance. Sponge Launcher is a desktop recreation of it, plus some cool extras. On your first launch, the executable reads the artwork, music, and level data from your own cartridge dump.
 
 ## Windows
 
