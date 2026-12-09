@@ -2,7 +2,7 @@
 
 <img src="art/sponge.svg" width="64" height="64" alt="">
 
-I grew up playing *SpongeBob SquarePants: SuperSponge* on the Game Boy Advance. Sponge Launcher is a desktop recreation of it, plus some cool extras. On your first launch, the executable reads the artwork, music, and level data from your own cartridge dump.
+I grew up playing *SpongeBob SquarePants: SuperSponge* on the Game Boy Advance. Sponge Launcher is a desktop recreation of it, plus some extras. On your first launch, the executable reads the artwork, music, and level data from your own cartridge dump.
 
 On a wide display you can see farther into each level, and where the map ends, the scenery carries into the margins. If you remember the game a particular way, turn on **Letterbox** for the original framing, or leave **Difficulty** and **HUD Transition** on **Original** for the familiar damage and timing.
 
