@@ -12,13 +12,13 @@ Prefer a tougher run? **Gameplay Options** goes all the way from double damage t
 
 **[Download Windows 1.3.0](https://github.com/kanaxia/sponge-launcher/releases/download/v1.3.0/Sponge-Launcher-Windows.zip)** · 64-bit Windows 10 and 11
 
-Extract the ZIP, put your compatible `.gba` file beside **Sponge Launcher.exe**, and open the launcher. [Windows guide and controls](docs/windows.md)
+Extract the ZIP, put your compatible `.gba` file beside **Sponge Launcher.exe**, and open the launcher. [Windows guide](docs/windows.md)
 
 ## Linux
 
 **[Download Linux 1.3.0](https://github.com/kanaxia/sponge-launcher/releases/download/v1.3.0/Sponge-Launcher-Linux.zip)** · x86-64 Flatpak
 
-Extract the ZIP, open **Sponge-Launcher.flatpak** in your software manager, and install it. The first time you open Sponge Launcher from your app menu, choose your cartridge dump. [Linux and Steam Deck guide](docs/linux.md)
+Extract the ZIP, open **Sponge-Launcher.flatpak** in your software manager, and install it. The first time you open Sponge Launcher from your app menu, choose your cartridge dump. [Linux guide](docs/linux.md)
 
 ## About the project
 
