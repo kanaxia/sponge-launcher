@@ -55,6 +55,4 @@ Both settings start on **Original**. Choose **Options Menu → Gameplay Options*
 
 Clear a level to save your progress. **Pause → Quit Level** takes you to the main menu. If you leave partway through a level, **Continue** starts you at the beginning of your saved level. You can revisit earlier stages or use **Enter A Password** from the main menu.
 
-To update, close the game and extract the new download into a fresh folder. Copy your **save** folder and **game-assets.dat** beside the new executable. The save carries your progress and preferences, including your fullscreen choice. If you only have the save, the launcher can import the ROM again. When the game folder is read-only, look for your save in `%APPDATA%\Sponge Launcher`.
-
 [Back to Sponge Launcher](../README.md)
