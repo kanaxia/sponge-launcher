@@ -1,6 +1,4 @@
-# Sponge Launcher – SuperSponge (GBA) PC Port
-
-<img src="art/sponge.svg" width="64" height="64" alt="">
+# <img src="art/sponge.svg" width="32" height="32" alt=""> Sponge Launcher – SuperSponge (GBA) PC Port
 
 I grew up playing *SpongeBob SquarePants: SuperSponge* on the Game Boy Advance. Sponge Launcher is a desktop recreation of it, plus some extras. On your first launch, the executable reads the artwork, music, and level data from your own cartridge dump.
 
