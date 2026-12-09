@@ -14,7 +14,6 @@ Stay online for installation in case Flatpak needs to download the shared GNOME 
 flatpak install --user ./Sponge-Launcher.flatpak
 ```
 
-
 ## Picture and sound
 
 A fresh install starts fullscreen. Press **F11** or **Alt+Enter** to switch to a window. The game remembers that choice. The expanded view shows more of each level, keeps the status panels near the edges, and carries the scenery into the margins where the playable map ends.
