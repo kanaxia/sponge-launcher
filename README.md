@@ -1,4 +1,4 @@
-# Sponge Launcher
+# Sponge Launcher – SuperSponge (GBA) PC Port
 
 <img src="art/sponge.svg" width="64" height="64" alt="">
 
