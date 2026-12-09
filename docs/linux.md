@@ -52,8 +52,6 @@ Set **HUD Transition** to **Fast** to make the status panels slide in and out tw
 
 Clearing a level saves your progress. **Pause → Quit Level** returns to the main menu. If you leave halfway through a level, **Continue** starts at the beginning of your saved level.
 
-To update from 1.1.2, close the game and install the new bundle the same way you installed the old one. Use the same installation scope (your account or all users) so Flatpak updates the existing copy. Your game data, progress, and fullscreen or window preference carry over.
-
 To back up or move your game, close the launcher and open `~/.var/app/io.github.kanaxia.SpongeLauncher/data/Sponge Launcher/`. Press **Ctrl+H** in your file manager if you can’t see `.var`. Keep `game-assets.dat` and the `save` folder together. These files can also be carried over from Windows.
 
 ## If something goes wrong
