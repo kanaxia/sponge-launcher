@@ -4,13 +4,15 @@
 
 I grew up playing *SpongeBob SquarePants: SuperSponge* on the Game Boy Advance. Sponge Launcher is a desktop recreation of it, plus some cool extras. On your first launch, the executable reads the artwork, music, and level data from your own cartridge dump.
 
+On a wide display you can see farther into each level, and where the map ends, the scenery carries into the margins. If you remember the game a particular way, turn on **Letterbox** for the original framing, or leave **Difficulty** and **HUD Transition** on **Original** for the familiar damage and timing.
+
+Prefer a tougher run? **Gameplay Options** goes all the way from double damage to a single lethal hit. You can also speed up the status panels, see the bindings for your controller, and return to the main menu from a paused level.
+
 ## Windows
 
 **[Download Windows 1.3.0](https://github.com/kanaxia/sponge-launcher/releases/download/v1.3.0/Sponge-Launcher-Windows.zip)** · 64-bit Windows 10 and 11
 
-Extract the ZIP, put your compatible `.gba` file beside **Sponge Launcher.exe**, and open the launcher. It starts fullscreen. On a wide display you can see farther into each level, and where the map ends, the scenery carries into the margins. If you remember the game a particular way, turn on **Letterbox** for the original framing, or leave **Difficulty** and **HUD Transition** on **Original** for the familiar damage and timing.
-
-Prefer a tougher run? **Gameplay Options** goes all the way from double damage to a single lethal hit. You can also speed up the status panels, see the bindings for your controller, and return to the main menu from a paused level. [Windows guide and controls](docs/windows.md)
+Extract the ZIP, put your compatible `.gba` file beside **Sponge Launcher.exe**, and open the launcher. [Windows guide and controls](docs/windows.md)
 
 ## Linux
 
