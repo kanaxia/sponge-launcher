@@ -2,6 +2,8 @@
 
 <img src="art/sponge.svg" width="64" height="64" alt="">
 
+My work is done. I have achieved perfection.
+
 I grew up playing *SpongeBob SquarePants: SuperSponge* on the Game Boy Advance. I made Sponge Launcher so I could revisit Bikini Bottom on a bigger screen, pick up a controller, and come back the next day with my progress saved. It’s a desktop recreation of the game. On your first launch, it reads the artwork, music, and level data from your own cartridge dump. After that, you can put the ROM away.
 
 ## Windows
