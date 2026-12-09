@@ -1,12 +1,10 @@
 # <img src="art/sponge.svg" width="32" height="32" alt=""> Sponge Launcher – SuperSponge (GBA) PC Port
 
-I grew up playing *SpongeBob SquarePants: SuperSponge* on the Game Boy Advance. Sponge Launcher is a desktop recreation of it, plus some extras. On your first launch, the executable reads the artwork, music, and level data from your own cartridge dump.
+I grew up playing *SpongeBob SquarePants: SuperSponge* on the Game Boy Advance. Sponge Launcher is a desktop recreation of it, plus some extras.
 
-**This project does not contain any game assets. You must provide them from your own legally acquired copy of the game to build the playable launcher.**
+**This project does not contain any game assets. You must provide them from your own legally acquired cartridge dump to build the playable launcher.**
 
-Most aspect ratios are supported. If you remember the game a particular way, turn on **Letterbox** for the original framing, or leave **Difficulty** and **HUD Transition** on **Original** for an unmodified feel.
-
-Prefer a tougher run? **Gameplay Options** goes all the way from double damage to a single lethal hit. You can also speed up the status panels, see the bindings for your controller, and return to the main menu from a paused level.
+Most aspect ratios are supported. If you remember the game a particular way, turn on **Letterbox** for the original framing, or leave **Difficulty** and **HUD Transition** on **Original** for an unmodified feel. Prefer a tougher run? **Gameplay Options** goes all the way from double damage to a single lethal hit. You can also speed up the status panels, see the bindings for your controller, and return to the main menu from a paused level.
 
 ## Windows
 
