@@ -1,6 +1,6 @@
 # <img src="art/sponge.svg" width="36" height="36" alt=""> Sponge Launcher
 
-I grew up playing *SpongeBob SquarePants: SuperSponge* on the Game Boy Advance. Sponge Launcher is a desktop recreation of it, plus some extras.
+I grew up playing *SpongeBob SquarePants: SuperSponge* on the Game Boy Advance. Sponge Launcher is a desktop port of it with some extra features.
 
 **[Download Sponge Launcher 2.0.1 for Windows](https://github.com/kanaxia/sponge-launcher/releases/download/v2.0.1/Sponge-Launcher-2.0.1-Windows-x64.zip)** &nbsp; · &nbsp; Windows 10 or 11 (64-bit) &nbsp; · &nbsp; 1.1 MB
 
